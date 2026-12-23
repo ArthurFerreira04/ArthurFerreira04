@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Arthur Ferreira, desenvolvedor iOS">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F05138"/>
+      <stop offset="1" stop-color="#B3261E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="20" fill="url(#g)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#fff">
+    <text x="56" y="150" font-size="76" font-weight="800" letter-spacing="-2">Arthur</text>
+    <text x="56" y="226" font-size="76" font-weight="800" letter-spacing="-2">Ferreira</text>
+    <text x="58" y="276" font-size="28" font-weight="500">Desenvolvedor iOS</text>
+  </g>
+  <rect x="500" y="40" width="652" height="260" rx="14" fill="#1F1F24"/>
+  <circle cx="526" cy="64" r="6" fill="#FF5F57"/>
+  <circle cx="546" cy="64" r="6" fill="#FEBC2E"/>
+  <circle cx="566" cy="64" r="6" fill="#28C840"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" fill="#fff">
+    <text x="528" y="114"><tspan fill="#FF7AB2" font-weight="700">struct</tspan> <tspan fill="#6BDFFF">Arthur</tspan>: <tspan fill="#DABAFF">DesenvolvedorMobile</tspan> {</text>
+    <text x="578" y="146"><tspan fill="#FF7AB2" font-weight="700">let</tspan> <tspan fill="#4EB0CC">cidade</tspan> = <tspan fill="#FF8170">"Uberlândia, MG"</tspan></text>
+    <text x="578" y="178"><tspan fill="#FF7AB2" font-weight="700">let</tspan> <tspan fill="#4EB0CC">ui</tspan>: [<tspan fill="#DABAFF">Framework</tspan>] = [.<tspan fill="#ACF2E4">uiKit</tspan>, .<tspan fill="#ACF2E4">swiftUI</tspan>]</text>
+    <text x="578" y="210"><tspan fill="#FF7AB2" font-weight="700">let</tspan> <tspan fill="#4EB0CC">arquitetura</tspan> = [<tspan fill="#FF8170">"MVVM-C"</tspan>, <tspan fill="#FF8170">"Clean"</tspan>]</text>
+    <text x="578" y="242"><tspan fill="#FF7AB2" font-weight="700">let</tspan> <tspan fill="#4EB0CC">testes</tspan> = <tspan fill="#FF7AB2" font-weight="700">true</tspan></text>
+    <text x="528" y="274">}</text>
+  </g>
+</svg>

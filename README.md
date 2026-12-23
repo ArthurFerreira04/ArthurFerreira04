@@ -1,96 +1,53 @@
-# 👨🏻‍💻 Arthur Ferreira
+<img src="banner.svg" alt="Arthur Ferreira, desenvolvedor iOS" width="100%" />
 
-**`Desenvolvedor Mobile`**
+Sou desenvolvedor mobile de Uberlândia, com foco em **iOS nativo**: Swift, UIKit com ViewCode e SwiftUI. Curso Sistemas de Informação na Anhanguera e gosto de código com responsabilidades bem separadas, coberto por testes e fácil de evoluir.
 
-Me chamo Arthur Ferreira de Souza, tenho 21 anos e sou natural de Uberlândia.
-Atualmente curso Sistemas de Informação na Anhanguera e atuo no desenvolvimento de aplicações mobile.
-Tenho foco em iOS com Swift e UIKit (ViewCode), aplicando boas práticas de arquitetura, separação de responsabilidades e atenção à performance e à experiência do usuário.
-Sou movido por aprendizado contínuo e por construir soluções bem estruturadas, legíveis e escaláveis.
-
-<p align="left">
-    <a href="https://github.com/ArthurFerreira04?tab=repositories&sort=stargazers">
-        <img
-            alt="Total de estrelas"
-            title="Total de estrelas no GitHub"
-            src="https://custom-icon-badges.demolab.com/github/stars/ArthurFerreira04?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/ArthurFerreira04?tab=followers">
-        <img
-            alt="Seguidores"
-            title="Me siga no GitHub"
-            src="https://custom-icon-badges.demolab.com/github/followers/ArthurFerreira04?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-    <a href="https://www.linkedin.com/in/turferreira/">
-        <img
-            alt="LinkedIn"
-            title="Meu LinkedIn"
-            src="https://img.shields.io/badge/LinkedIn-Contato-blue?style=for-the-badge&logo=linkedin&logoColor=white"
-        />
-    </a>
+<p>
+  <a href="https://www.linkedin.com/in/turferreira/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Vamos_conversar-F05138?style=for-the-badge" /></a>
+  <a href="https://github.com/ArthurFerreira04?tab=repositories"><img alt="Ver repositórios" src="https://img.shields.io/badge/GitHub-Ver_repositórios-1F1F24?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
----
+## Projetos em destaque
 
-### 🤖 Linguagens e Tecnologias
+### 🎬 [TMDB Movie](https://github.com/ArthurFerreira04/TMDBMovie)
 
-<img
-    align="left"
-    alt="Swift"
-    title="Swift"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg"
-/>
-<img
-    align="left"
-    alt="Android"
-    title="Android"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain.svg"
-/>
-<img
-    align="left"
-    alt="Flutter"
-    title="Flutter"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"
-/>
-<img
-    align="left"
-    alt="Next.js"
-    title="Next.js"
-    width="30px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg"
-/>
-<br/>
-<br/>
+[![iOS Build](https://github.com/ArthurFerreira04/TMDBMovie/actions/workflows/ios.yml/badge.svg)](https://github.com/ArthurFerreira04/TMDBMovie/actions/workflows/ios.yml)
 
----
+Catálogo de filmes e séries com busca paginada, filtros por gênero, trailer, elenco, onde assistir e favoritos.
+
+- **UIKit 100% ViewCode** em MVVM-C, com design system próprio
+- `URLSession` com `async/await` e cache de imagens em `actor`
+- **Mais de 30 testes unitários** com XCTest e build no GitHub Actions
+
+<p align="center">
+  <img src="tmdb-movie.png" alt="TMDB Movie: tela de abertura, home com filtros e detalhe do filme" width="640" />
+</p>
+
+### ▶️ [CoursePlayer](https://github.com/ArthurFerreira04/CoursePlayer)
+
+Catálogo de aulas com player de vídeo próprio e streaming em HLS.
+
+- **SwiftUI** com `@Observable`, use cases e repositórios atrás de protocolos
+- Player customizado sobre **AVFoundation**: seek, arraste, buffering e tratamento de erro
+- Testes de use cases, ViewModels, mapper e estados de reprodução com **Swift Testing**
+
+<p align="center">
+  <img src="courseplayer.png" alt="CoursePlayer: lista de aulas e aula com o player de vídeo" width="420" />
+</p>
 
 ## Stack
 
-**iOS (Swift):** UIKit com ViewCode e Auto Layout, componentização de UI, **gerenciamento de memória com ARC**, value vs reference types, closures, protocolos e extensões  
-**Gerenciamento de Dependências:** Swift Package Manager (SPM), organização modular e versionamento  
-**Arquitetura:** MVVM/MVP, Clean Architecture, Coordinator, Injeção de Dependência  
-**Qualidade:** XCTest, testes unitários, mocks, lint e CI  
-**Networking:** URLSession, Codable, erros tipados, retries e timeout
+<img src="https://skillicons.dev/icons?i=swift,kotlin,androidstudio,flutter,nextjs" alt="Swift, Kotlin, Android, Flutter e Next.js" />
 
----
+| Área | O que uso |
+|---|---|
+| **Interface** | UIKit, ViewCode, Auto Layout, SwiftUI, componentização |
+| **Arquitetura** | MVVM, MVP, Clean Architecture, Coordinator, injeção de dependência |
+| **Linguagem** | ARC, value e reference types, closures, protocolos e extensões, `async/await` |
+| **Rede** | URLSession, Codable, erros tipados, retries e timeout |
+| **Qualidade** | XCTest, Swift Testing, mocks, lint e CI |
+| **Dependências** | Swift Package Manager, organização modular e versionamento |
 
-### 📊 Estatísticas
+## 📊 Estatísticas
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=ArthurFerreira04&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
-    height="170"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurFerreira04&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-    height="170"
-  />
-</p>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurFerreira04&layout=compact&theme=transparent&hide_border=true&disable_animations=true&title_color=F05138&custom_title=Linguagens%20mais%20usadas" alt="Linguagens mais usadas nos repositórios públicos" />
